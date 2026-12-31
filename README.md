@@ -5,7 +5,9 @@
 - [哲听 ZTMusic](https://github.com/XuBuYuan17/ZTMusic) —— 第三方音乐客户端，网易云 + B 站 + 本地曲库
 - [博客](https://blog.xubuyuan.top) —— Hexo 自托管，写踩坑记录
 
-平时用的：Linux / Nginx / Docker / MySQL / MongoDB / Redis / Bash / PowerShell
+平时用的：
+
+![stack](https://skillicons.dev/icons?i=linux,nginx,docker,mysql,mongodb,redis,bash,powershell)
 
 <div align="center">
 
