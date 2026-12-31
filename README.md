@@ -20,18 +20,12 @@
 
 ![skills](https://skillicons.dev/icons?i=linux,bash,powershell,git,github,githubactions,nginx,docker,rust,ts,js,svelte,flutter,dart,hexo,vscode,mysql,mongodb,redis)
 
-## 📊 数据
+## 📊 一些数字
 
-<table>
-<tr>
-<td width="50%">
-<img src="https://github-readme-stats.vercel.app/api?username=XuBuYuan17&show_icons=true&theme=transparent&hide_border=true&count_private=true" alt="GitHub Stats"/>
-</td>
-<td width="50%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=XuBuYuan17&layout=compact&theme=transparent&hide_border=true" alt="Top Langs"/>
-</td>
-</tr>
-</table>
+![ZTMusic stars](https://img.shields.io/github/stars/XuBuYuan17/ZTMusic?style=flat-square&label=ZTMusic%20Stars)
+![ZTMusic 年提交](https://img.shields.io/github/commit-activity/y/XuBuYuan17/ZTMusic?style=flat-square&label=ZTMusic%20commits/yr)
+![博客年提交](https://img.shields.io/github/commit-activity/y/XuBuYuan17/XuBuYuan17.github.io?style=flat-square&label=Blog%20commits/yr)
+![followers](https://img.shields.io/github/followers/XuBuYuan17?style=flat-square&label=Followers)
 
 <div align="center">
 
